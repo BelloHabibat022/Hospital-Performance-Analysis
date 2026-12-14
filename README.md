@@ -38,3 +38,7 @@ The dataset used for this project includes hospital records containing patient i
 ## Conclusion
 This analysis provides valuable insights into hospital operations and patient trends. The findings can help healthcare stakeholders make informed decisions to improve service delivery, optimize resource allocation, and enhance patient outcomes.
 
+### Dashboard overview
+
+<img width="720" height="389" alt="hospital-dashboard" src="https://github.com/user-attachments/assets/865c866c-4a18-4d34-b398-01eacda30cd3" />
+
